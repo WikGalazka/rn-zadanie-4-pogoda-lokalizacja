@@ -13,7 +13,10 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Aplikacja uzywa lokalizacji, aby pokazac pogode dla aktualnego miejsca."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -24,6 +27,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Aplikacja uzywa lokalizacji, aby pokazac pogode dla aktualnego miejsca."
+        }
+      ]
+    ]
   }
 }
